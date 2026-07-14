@@ -3,285 +3,245 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="LuciDent Odontología Integral - Cuidado dental de alta gama con un enfoque cálido y estético. Síguenos en TikTok y agenda tu cita al 0984872478.">
-    <title>LuciDent | Odontología Integral de Alta Gama</title>
-    
-    <!-- Google Fonts -->
+    <meta name="description" content="LuciDent Odontología Integral · Odontóloga Daniela Salas. Odontología familiar y pediátrica con cariño en el Valle de los Chillos. Citas: 098 487 2478.">
+    <title>LuciDent · Odontología Integral — Odontóloga Daniela Salas</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    
-    <!-- CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="styles.css">
-    
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-    <!-- Header / Navigation -->
-    <header class="main-header" id="header">
-        <div class="header-container">
-            <a href="#" class="logo">
-                <span class="brand-luci">Luci</span><span class="brand-dent">Dent</span>
-                <span class="subtitle-logo">Odontología Integral</span>
+    <!-- ======= HEADER ======= -->
+    <header class="site-header" id="header">
+        <div class="shell header-inner">
+            <a href="#inicio" class="brand">
+                <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-tooth"></i></span>
+                <span class="brand-text">
+                    <strong>LuciDent</strong>
+                    <em>Odontología Integral</em>
+                </span>
             </a>
-            
-            <nav class="nav-menu" id="navMenu">
-                <ul>
-                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
-                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
-                    <li><a href="#galeria" class="nav-link">Galería</a></li>
-                    <li><a href="#tiktok-feed" class="nav-link">Tendencias</a></li>
-                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
-                </ul>
+            <nav class="nav" id="nav">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#galeria" class="nav-link">Galería</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
             </nav>
-            
             <div class="header-actions">
-                <a href="https://wa.me/593984872478?text=Hola%20LuciDent,%20deseo%20agendar%20una%20cita%20médica." target="_blank" class="btn btn-primary btn-header">
-                    <span>Agendar Cita</span> <i class="fa-solid fa-tooth"></i>
+                <a href="https://wa.me/593984872478?text=Hola%20LuciDent,%20deseo%20agendar%20una%20cita." target="_blank" rel="noopener" class="btn btn-solid btn-sm">
+                    <i class="fa-brands fa-whatsapp"></i><span>Agendar cita</span>
                 </a>
-                <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
+                <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span><span></span><span></span>
                 </button>
             </div>
         </div>
     </header>
 
     <main>
-        <!-- Hero Section -->
-        <section id="inicio" class="hero-section">
-            <div class="hero-bg-overlay"></div>
-            <div class="hero-container">
-                <div class="hero-content">
-                    <span class="badge">Luz, Puresa & Estética Dental</span>
-                    <h1>Ilumina Tu Sonrisa Con LuciDent</h1>
-                    <p class="hero-description">
-                        Combinamos odontología clínica avanzada con un sentido artístico de la estética dental. Brindamos una experiencia relajante y resultados espectaculares para que tu sonrisa brille con luz propia.
+        <!-- ======= HERO ======= -->
+        <section class="hero" id="inicio">
+            <div class="shell hero-grid">
+                <div class="hero-copy reveal">
+                    <span class="eyebrow"><i class="fa-solid fa-heart"></i> Odontología familiar &amp; pediátrica</span>
+                    <h1>Sonrisas sanas,<br><span class="hl">sin miedo al dentista</span></h1>
+                    <p class="lead">
+                        En <strong>LuciDent</strong>, la Odontóloga <strong>Daniela Salas</strong> cuida la salud bucal de
+                        toda tu familia con paciencia y cariño, en un ambiente pensado para que grandes y pequeños se sientan tranquilos.
                     </p>
                     <div class="hero-cta">
-                        <a href="https://wa.me/593984872478?text=Hola%20LuciDent,%20deseo%20agendar%20una%20cita%20médica." target="_blank" class="btn btn-primary"><span>Agendar Evaluación 📱</span></a>
-                        <a href="#tiktok-feed" class="btn btn-secondary"><span>Ver en TikTok</span></a>
-                    </div>
-                </div>
-                
-                <div class="hero-visual">
-                    <div class="main-image-wrapper">
-                        <!-- Clave Image from provided resources for page 6 -->
-                        <img src="imagenes/imagenclave.png" alt="LuciDent Odontología Integral" class="hero-img">
-                        <div class="floating-badge-experiencia">
-                            <i class="fa-solid fa-wand-magic-sparkles"></i>
-                            <div>
-                                <h4>Diseño Estético</h4>
-                                <p>Resultados radiantes garantizados</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Authority / Core Pillars -->
-        <section id="nosotros" class="authority-section">
-            <div class="container">
-                <div class="section-title-wrapper text-center">
-                    <span class="section-subtitle">Por qué elegirnos</span>
-                    <h2 class="section-title">El Estilo LuciDent</h2>
-                    <p class="section-desc">Diseñamos sonrisas a través de un enfoque clínico delicado, combinando técnica y confort.</p>
-                </div>
-                
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa-solid fa-leaf"></i>
-                        </div>
-                        <h3>Odontología Delicada</h3>
-                        <p>Procedimientos diseñados para ser suaves y libres de molestias, creando una experiencia clínica completamente placentera.</p>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa-solid fa-microscope"></i>
-                        </div>
-                        <h3>Diagnóstico Digital</h3>
-                        <p>Utilizamos herramientas e imágenes de alta definición para planificar con total precisión y seguridad clínica.</p>
-                    </div>
-                    
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa-solid fa-gem"></i>
-                        </div>
-                        <h3>Estética Exclusiva</h3>
-                        <p>Tratamientos cosmetológicos avanzados y materiales de alta pureza para un acabado natural y deslumbrante.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Image Gallery Showcase -->
-        <section id="galeria" class="gallery-section">
-            <div class="container">
-                <div class="section-title-wrapper text-center">
-                    <span class="section-subtitle">Instalaciones & Casos</span>
-                    <h2 class="section-title">Galería LuciDent</h2>
-                    <p class="section-desc">Descubre de cerca nuestras salas clínicas y el cuidado excepcional de nuestro equipo odontológico.</p>
-                </div>
-                
-                <div class="gallery-grid">
-                    <div class="gallery-item">
-                        <img src="imagenes/Captura de pantalla 2026-07-13 212355.png" alt="Instalaciones LuciDent 1">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="imagenes/Captura de pantalla 2026-07-13 212437.png" alt="Instalaciones LuciDent 2">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="imagenes/Captura de pantalla 2026-07-13 212457.png" alt="Tratamiento LuciDent">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="imagenes/Captura de pantalla 2026-07-13 212532.png" alt="Atención Clínica LuciDent">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="imagenes/Captura de pantalla 2026-07-13 212553.png" alt="Tecnología LuciDent">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="imagenes/Captura de pantalla 2026-07-13 212608.png" alt="Equipo LuciDent">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Advanced TikTok Integration Section -->
-        <section id="tiktok-feed" class="tiktok-section">
-            <div class="container">
-                <div class="tiktok-card">
-                    <div class="tiktok-info">
-                        <span class="badge-white">Tendencias & Educación</span>
-                        <h2>LuciDent en TikTok</h2>
-                        <p>Compartimos tips de salud bucal, casos de éxito antes y después, y el detrás de escena de nuestra clínica de forma dinámica y divertida.</p>
-                        <a href="https://www.tiktok.com/@lucident.odontolo?_r=1&_t=ZS-95QZiE4OgwW" target="_blank" class="btn btn-secondary-white">
-                            <span>Seguir en TikTok</span> <i class="fa-brands fa-tiktok"></i>
+                        <a href="https://wa.me/593984872478?text=Hola%20LuciDent,%20deseo%20agendar%20una%20cita." target="_blank" rel="noopener" class="btn btn-solid">
+                            <span>Agendar cita</span> <i class="fa-solid fa-arrow-right"></i>
                         </a>
+                        <a href="https://www.tiktok.com/@lucident.odontolo" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-brands fa-tiktok"></i> <span>Ver TikTok</span></a>
                     </div>
-                    <div class="tiktok-preview-grid">
-                        <div class="tiktok-video-placeholder">
-                            <i class="fa-brands fa-tiktok"></i>
-                            <p>Tips de Cepillado Correcto</p>
-                            <span>@lucident.odontolo</span>
-                        </div>
-                        <div class="tiktok-video-placeholder">
-                            <i class="fa-brands fa-tiktok"></i>
-                            <p>Diseño de Sonrisa Caso Real</p>
-                            <span>@lucident.odontolo</span>
-                        </div>
-                        <div class="tiktok-video-placeholder">
-                            <i class="fa-brands fa-tiktok"></i>
-                            <p>Tour por el Consultorio</p>
-                            <span>@lucident.odontolo</span>
-                        </div>
+                    <ul class="hero-badges">
+                        <li><span class="pill"><i class="fa-solid fa-child-reaching"></i></span> Especialistas en niños</li>
+                        <li><span class="pill"><i class="fa-solid fa-face-smile-beam"></i></span> Trato amable</li>
+                    </ul>
+                </div>
+                <div class="hero-visual reveal">
+                    <div class="blob-img">
+                        <img src="imagenes/imagenclave.png" alt="Paciente feliz en LuciDent Odontología Integral" loading="eager">
+                    </div>
+                    <div class="hero-chip">
+                        <i class="fa-solid fa-tooth"></i>
+                        <div><strong>Daniela Salas</strong><span>Odontóloga</span></div>
+                    </div>
+                    <div class="hero-emoji e1">🦷</div>
+                    <div class="hero-emoji e2">💜</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= VALORES ======= -->
+        <section class="values">
+            <div class="shell values-inner">
+                <div class="value reveal"><i class="fa-solid fa-hand-holding-heart"></i><div><strong>Trato cercano</strong><span>Pacientes de todas las edades</span></div></div>
+                <div class="value reveal"><i class="fa-solid fa-spray-can-sparkles"></i><div><strong>Bioseguridad</strong><span>Ambiente limpio y seguro</span></div></div>
+                <div class="value reveal"><i class="fa-solid fa-wand-magic-sparkles"></i><div><strong>Sin dolor</strong><span>Procedimientos suaves</span></div></div>
+            </div>
+        </section>
+
+        <!-- ======= NOSOTROS ======= -->
+        <section class="about" id="nosotros">
+            <div class="shell about-grid">
+                <div class="about-visual reveal">
+                    <div class="about-media">
+                        <img src="imagenes/Captura de pantalla 2026-07-13 212457.png" alt="Odontóloga Daniela Salas atendiendo con cariño en LuciDent">
+                    </div>
+                </div>
+                <div class="about-copy reveal">
+                    <span class="eyebrow">Sobre LuciDent</span>
+                    <h2 class="section-title">Un lugar donde ir<br>al dentista da gusto</h2>
+                    <p class="section-desc">Sabemos que la primera visita marca la relación de por vida con la salud bucal. Por eso en LuciDent convertimos cada cita en una experiencia tranquila, cercana y hasta divertida para los más pequeños.</p>
+                    <div class="about-points">
+                        <div><i class="fa-solid fa-circle-check"></i><span>Acompañamiento paciente a niños y padres</span></div>
+                        <div><i class="fa-solid fa-circle-check"></i><span>Explicamos cada paso con calma y claridad</span></div>
+                        <div><i class="fa-solid fa-circle-check"></i><span>Ambiente amable, colorido y libre de estrés</span></div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contacto" class="contact-section">
-            <div class="container">
-                <div class="contact-card">
-                    <div class="contact-info">
-                        <span class="badge-white">Reserva Inmediata</span>
-                        <h2>Escríbenos o Visítanos</h2>
-                        <p>Coordinar tu cita de evaluación es simple y rápido a través de nuestros canales directos.</p>
-                        
-                        <div class="contact-methods">
-                            <a href="https://wa.me/593984872478?text=Hola%20LuciDent,%20deseo%20agendar%20una%20cita%20médica." target="_blank" class="method-item">
-                                <div class="method-icon"><i class="fa-brands fa-whatsapp"></i></div>
-                                <div>
-                                    <h4>WhatsApp Directo</h4>
-                                    <p>0984872478</p>
-                                </div>
-                            </a>
-                            <a href="https://www.tiktok.com/@lucident.odontolo?_r=1&_t=ZS-95QZiE4OgwW" target="_blank" class="method-item">
-                                <div class="method-icon"><i class="fa-brands fa-tiktok"></i></div>
-                                <div>
-                                    <h4>Tiktok Oficial</h4>
-                                    <p>@lucident.odontolo</p>
-                                </div>
-                            </a>
-                            <div class="method-item">
-                                <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
-                                <div>
-                                    <h4>Ubicación Clínica</h4>
-                                    <p>LuciDent Odontología Integral, Sangolquí (Consulte el mapa interactivo para indicaciones).</p>
-                                </div>
-                            </div>
+        <!-- ======= SERVICIOS ======= -->
+        <section class="services" id="servicios">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Nuestros servicios</span>
+                    <h2 class="section-title">Odontología integral<br>para toda la familia</h2>
+                </div>
+                <div class="svc-grid">
+                    <article class="svc svc-lg reveal">
+                        <span class="svc-ico"><i class="fa-solid fa-child-reaching"></i></span>
+                        <h3>Odontología pediátrica</h3>
+                        <p>Cuidamos los primeros dientes con juego y paciencia, para que tus hijos crezcan felices y sin miedo al odontólogo.</p>
+                        <a href="https://wa.me/593984872478?text=Hola,%20información%20sobre%20odontología%20pediátrica." target="_blank" rel="noopener" class="svc-link">Consultar <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                    <article class="svc reveal"><span class="svc-ico"><i class="fa-solid fa-wand-magic-sparkles"></i></span><h3>Profilaxis y limpieza</h3><p>Higiene dental profunda para una boca sana y fresca.</p></article>
+                    <article class="svc reveal"><span class="svc-ico"><i class="fa-solid fa-tooth"></i></span><h3>Restauraciones</h3><p>Calzas y resinas estéticas que devuelven forma y función.</p></article>
+                    <article class="svc reveal"><span class="svc-ico"><i class="fa-solid fa-diagram-project"></i></span><h3>Endodoncia</h3><p>Tratamientos de conducto para salvar tus piezas dentales.</p></article>
+                    <article class="svc reveal"><span class="svc-ico"><i class="fa-solid fa-star"></i></span><h3>Estética dental</h3><p>Blanqueamiento y diseño de sonrisa para lucir tu mejor versión.</p></article>
+                    <article class="svc reveal"><span class="svc-ico"><i class="fa-solid fa-align-center"></i></span><h3>Ortodoncia</h3><p>Alineamos tu mordida para una sonrisa armónica.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= GALERÍA ======= -->
+        <section class="space" id="galeria">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Galería</span>
+                    <h2 class="section-title">Momentos LuciDent</h2>
+                    <p class="section-desc center">Pequeños pacientes felices y sonrisas cuidadas con dedicación.</p>
+                </div>
+                <div class="gallery">
+                    <figure class="g-item g-tall reveal"><img src="imagenes/Captura de pantalla 2026-07-13 212355.png" alt="Atención pediátrica en LuciDent"></figure>
+                    <figure class="g-item reveal"><img src="imagenes/Captura de pantalla 2026-07-13 212532.png" alt="Odontóloga Daniela Salas con pequeña paciente"></figure>
+                    <figure class="g-item reveal"><img src="imagenes/Captura de pantalla 2026-07-13 212608.png" alt="Niña tranquila durante su tratamiento en LuciDent"></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= TIKTOK ======= -->
+        <section class="social-cta">
+            <div class="shell social-card reveal">
+                <div class="social-copy">
+                    <span class="eyebrow eyebrow-light">Síguenos</span>
+                    <h2>Mira nuestro día a día<br>en TikTok</h2>
+                    <p>Consejos, sonrisas y el lado más humano de LuciDent. ¡Te esperamos!</p>
+                </div>
+                <a href="https://www.tiktok.com/@lucident.odontolo" target="_blank" rel="noopener" class="btn btn-white social-btn">
+                    <i class="fa-brands fa-tiktok"></i><span>@lucident.odontolo</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ======= CONTACTO ======= -->
+        <section class="contact" id="contacto">
+            <div class="shell contact-grid">
+                <div class="contact-copy reveal">
+                    <span class="eyebrow">Agenda tu cita</span>
+                    <h2 class="section-title">Estamos listos<br>para recibirte</h2>
+                    <p class="section-desc">Escríbenos por WhatsApp y coordinamos la cita perfecta para ti y tu familia.</p>
+                    <div class="contact-methods">
+                        <a href="https://wa.me/593984872478?text=Hola%20LuciDent,%20deseo%20agendar%20una%20cita." target="_blank" rel="noopener" class="method">
+                            <span class="method-ico"><i class="fa-brands fa-whatsapp"></i></span>
+                            <span class="method-txt"><strong>WhatsApp / Citas</strong><em>098 487 2478</em></span>
+                        </a>
+                        <a href="https://www.tiktok.com/@lucident.odontolo" target="_blank" rel="noopener" class="method">
+                            <span class="method-ico"><i class="fa-brands fa-tiktok"></i></span>
+                            <span class="method-txt"><strong>TikTok</strong><em>@lucident.odontolo</em></span>
+                        </a>
+                        <div class="method method-static">
+                            <span class="method-ico"><i class="fa-solid fa-location-dot"></i></span>
+                            <span class="method-txt"><strong>Ubicación</strong><em>Valle de los Chillos · Sangolquí</em></span>
                         </div>
                     </div>
-                    
-                    <div class="contact-map">
-                        <iframe 
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.6631853683074!2d-78.46903518524653!3d-0.33511549976115995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d5bd0013d0c713%3A0x79019fb3a9562f5d!2sLuciDent%20Odontolog%C3%ADa%20Integral!5e0!3m2!1ses!2sec!4v1700000000000!5m2!1ses!2sec" 
-                            width="100%" 
-                            height="100%" 
-                            style="border:0;" 
-                            allowfullscreen="" 
-                            loading="lazy" 
-                            referrerpolicy="no-referrer-when-downgrade">
-                        </iframe>
+                    <div class="social-placeholder">
+                        <span>Más redes pronto</span>
+                        <div class="social-row">
+                            <a href="https://www.tiktok.com/@lucident.odontolo" target="_blank" rel="noopener" class="soc" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                            <a href="#" class="soc" aria-label="Instagram (por definir)"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="soc" aria-label="Facebook (por definir)"><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                        <em class="hint">Instagram y Facebook oficiales a completar en la versión final.</em>
+                    </div>
+                </div>
+                <div class="contact-map reveal">
+                    <div class="map-frame">
+                        <iframe title="Ubicación de LuciDent"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.6!2d-78.46681!3d-0.3351155!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d5bd0013d0c713%3A0x79019fb3a9562f5d!2sLuciDent%20Odontolog%C3%ADa%20Integral!5e0!3m2!1ses!2sec!4v1700000000000!5m2!1ses!2sec"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="main-footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <span class="logo-text">Luci<span>Dent</span></span>
-                    <p class="brand-desc">Odontología clínica de alta gama orientada a la estética y el bienestar familiar.</p>
-                </div>
-                
-                <div class="footer-links">
-                    <h4>Navegación</h4>
-                    <ul>
-                        <li><a href="#inicio">Inicio</a></li>
-                        <li><a href="#nosotros">Nosotros</a></li>
-                        <li><a href="#galeria">Galería</a></li>
-                        <li><a href="#tiktok-feed">Tendencias</a></li>
-                        <li><a href="#contacto">Contacto</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-disclaimer">
-                    <h4>Demo Técnico - Pendientes</h4>
-                    <p class="demo-note">
-                        <i class="fa-solid fa-circle-info"></i> Esta es una <strong>maqueta interactiva de pre-venta</strong>. Se sugiere añadir los siguientes datos en la entrega definitiva:
-                    </p>
-                    <ul class="demo-bullet-notes">
-                        <li><i class="fa-solid fa-envelope"></i> Dirección de correo electrónico oficial de LuciDent.</li>
-                        <li><i class="fa-solid fa-clock"></i> Detalle de horarios y días de atención clínica.</li>
-                        <li><i class="fa-solid fa-link"></i> Enlaces directos a otras redes sociales (Instagram/Facebook).</li>
-                    </ul>
-                </div>
+    <!-- ======= FOOTER ======= -->
+    <footer class="site-footer">
+        <div class="shell footer-grid">
+            <div class="footer-brand">
+                <a href="#inicio" class="brand brand-footer">
+                    <span class="brand-mark"><i class="fa-solid fa-tooth"></i></span>
+                    <span class="brand-text"><strong>LuciDent</strong><em>Odontología Integral</em></span>
+                </a>
+                <p>Odontología familiar y pediátrica con cariño. Odontóloga Daniela Salas.</p>
             </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; 2026 LuciDent. Todos los derechos reservados.</p>
-                <p class="dev-signature">Diseño y Estilo Rose Gold Premium</p>
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#galeria">Galería</a>
+                <a href="#contacto">Contacto</a>
             </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <a href="tel:0984872478">098 487 2478</a>
+                <a href="https://www.tiktok.com/@lucident.odontolo" target="_blank" rel="noopener">TikTok</a>
+                <span>Valle de los Chillos</span>
+            </div>
+            <div class="footer-note">
+                <h4><i class="fa-solid fa-circle-info"></i> Nota de demo</h4>
+                <p>Propuesta de preventa de alta fidelidad. En la versión final se completan: Instagram y Facebook, correo corporativo, dirección exacta y video institucional.</p>
+            </div>
+        </div>
+        <div class="shell footer-bottom">
+            <p>© 2026 LuciDent · Todos los derechos reservados.</p>
+            <p>Diseño premium de preventa</p>
         </div>
     </footer>
 
-    <!-- Floating WhatsApp CTA -->
-    <a href="https://wa.me/593984872478?text=Hola%20LuciDent,%20deseo%20agendar%20una%20cita%20médica." target="_blank" class="whatsapp-floating" aria-label="Escríbenos por WhatsApp">
+    <a href="https://wa.me/593984872478?text=Hola%20LuciDent,%20deseo%20agendar%20una%20cita." target="_blank" rel="noopener" class="wa-float" aria-label="Escríbenos por WhatsApp">
         <i class="fa-brands fa-whatsapp"></i>
-        <span class="floating-tooltip">¿Agendar Cita? Escríbenos</span>
     </a>
 
-    <!-- JS -->
     <script src="script.js"></script>
 </body>
 </html>
